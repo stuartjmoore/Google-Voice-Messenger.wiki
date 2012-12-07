@@ -1,1 +1,7 @@
-Welcome to the Google-Voice-Messenger wiki!
+Welcome. All help is welcome, no matter what the level of expertise. If you want a better Google Voice app, then you deserve to have a say.
+
+Post all wishes in [Design Ideas](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/Design-Ideas).
+
+Before we get started, we need to figure out the API calls, so do some research and add it to [API Calls Research](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/API-Calls-Research).
+
+Once we're working, we need to be on the same page code wise, so read up on (and edit) [Code Object Modules](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/Code-Object-Modules).
