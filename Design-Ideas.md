@@ -33,7 +33,7 @@ Post ideas and PNGs here.
 
 ### Stuart
 
-To kick things off, I uploaded a [sample conversation screen](https://github.com/stuartjmoore/Google-Voice-Messenger/tree/master/Mocks) (PNGs & PSD).
+To kick things off, I uploaded a [simple conversation screen](https://github.com/stuartjmoore/Google-Voice-Messenger/tree/master/Mocks) (PNGs & PSD).
 
 ## Icon & Name
 
