@@ -1,6 +1,6 @@
 Hello. All help is welcome, no matter what the level of expertise. If you want a better Google Voice app, then you deserve to have a say.
 
-Check-in by editing [people](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/People).
+Check-in by editing [People](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/People).
 
 Post all wishes in [Design Ideas](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/Design-Ideas).
 
