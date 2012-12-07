@@ -12,6 +12,14 @@
 
 To retrieve a user's inbox.
 
+*URL*
+
+https://www.google.com/voice/inbox/recent/inbox/
+
+*Response*
+
+XML of JSON and HMTL
+
 ### Push Notifications
 
 The URL (and headers) to enable push notifications.
