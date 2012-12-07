@@ -16,11 +16,11 @@ To retrieve a user's inbox.
 
 The URL (and headers) to enable push notifications.
 
-**URL**
+*URL*
 
 https://clients4.google.com/voice/xpc/checkMessages?r=[something]
 
-**Response**
+*Response*
 
 JSON of all unread counts (No HTML!)
 
@@ -34,10 +34,10 @@ The URL and returned tokens to log a user in.
 
 ### Unknown
 
-**URL**
+*URL*
 
 https://www.google.com/voice/new/u/0/experiments
 
-**Response**
+*Response*
 
 JSON of just "[0]"
