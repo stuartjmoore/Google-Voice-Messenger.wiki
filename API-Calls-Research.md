@@ -1,20 +1,25 @@
 # Research
 
-## Other Libraries
+## Other Libraries/Resources
 
 - [Google Voice Java](http://code.google.com/p/google-voice-java/)
+- [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing)
 - [voice.js](https://github.com/amper5and/voice.js)
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
 
 ## URLs
 
-### Get Inbox
+### Message Lists
 
-To retrieve a user's inbox.
+To retrieve a user's messages.
 
 *URL*
 
-https://www.google.com/voice/inbox/recent/inbox/
+- https://www.google.com/voice/inbox/recent/inbox/
+- https://www.google.com/voice/inbox/recent/starred/
+- https://www.google.com/voice/inbox/recent/sms/
+- https://www.google.com/voice/inbox/recent/spam/
+- https://www.google.com/voice/inbox/recent/trash/
 
 *Response*
 
@@ -40,6 +45,18 @@ JSON of all unread counts (No HTML!)
 
 To send a message.
 
+*URL*
+
+POST /voice/sms/send/ phoneNumber=[number to text]&text=[URL Encoded message]&_rnr_se=[pull from page]
+
+***
+
+### Mark Read
+
+*URL*
+
+POST /voice/inbox/mark/ messages=[message id]&read=1&_rnr_se=[pull from page]
+
 ***
 
 ### Login
@@ -64,7 +81,6 @@ JSON of just "[0]"
 
 - https://www.google.com/voice/inbox/recent/starred/
 - https://www.google.com/voice/inbox/recent/all/
-- https://www.google.com/voice/inbox/recent/spam/
 - https://www.google.com/voice/inbox/recent/spam/
 - https://www.google.com/voice/inbox/recent/voicemail/
 - https://www.google.com/voice/inbox/recent/sms/
