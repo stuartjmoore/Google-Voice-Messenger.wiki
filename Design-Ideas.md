@@ -48,3 +48,7 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 - Messenger / Messaging / Messages
 - Convo / Conversations
 - Inbox
+
+### Navarr
+
+We could always go the ideology route and call it "Musketeer"  (One for all and all for one)
