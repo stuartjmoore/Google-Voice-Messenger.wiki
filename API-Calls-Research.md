@@ -6,6 +6,7 @@
 - [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing)
 - [voice.js](https://github.com/amper5and/voice.js)
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
+- [Push Notifications](http://tokudu.com/2010/how-to-implement-push-notifications-for-android/)
 
 ## URLs
 
