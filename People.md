@@ -17,3 +17,8 @@ Check-in! Let us know who Development,  are and how you can help.
 - Abilities: Android Dev, Web Development
 - Devices: HTC DoubleShot, HTC G2 with access to Samsung Galaxy SIII
 - Website: [phurious.info] (http://phurious.info) (Currently down, setting up a new server)
+
+**Vince Tran**
+- Abilities: Graphic Design, Android Development, UX 
+- Devices: Galaxy Nexus
+- Website: [vincetran.me] (http://vincetran.me) [Twitter] (http://twitter.com/vincetran)
