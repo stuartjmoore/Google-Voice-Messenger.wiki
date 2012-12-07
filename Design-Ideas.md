@@ -8,11 +8,8 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 ### Screens
 
-- Inbox
-- Starred
-- History
-- Trash
-- Spam
+- Inbox/Starred/History/Trash/Spam
+- Conversation
 
 ### Actions
 
