@@ -20,6 +20,8 @@ https://www.google.com/voice/inbox/recent/inbox/
 
 XML of JSON and HMTL
 
+***
+
 ### Push Notifications
 
 The URL (and headers) to enable push notifications.
@@ -32,13 +34,19 @@ https://clients4.google.com/voice/xpc/checkMessages?r=[something]
 
 JSON of all unread counts (No HTML!)
 
+***
+
 ### Send Message
 
 To send a message.
 
+***
+
 ### Login
 
 The URL and returned tokens to log a user in.
+
+***
 
 ### Unknown
 
@@ -49,6 +57,8 @@ https://www.google.com/voice/new/u/0/experiments
 *Response*
 
 JSON of just "[0]"
+
+***
 
 ### Unsorted URLs
 
