@@ -9,7 +9,7 @@ Check-in! Let us know who Development,  are and how you can help.
 - Website: [stuartjmoore.com](http://www.stuartjmoore.com/)
 
 **Navarr Barnier**
-- Abilities: Web Development, Android Dev 
+- Abilities: Web Dev (PHP, MySQL, NodeJS), Android Dev, Agile Project Planing Methodologies
 - Devices: Galaxy Nexus, Xoom, Intercept 
 - Website: [tech.navarr.me](http://tech.navarr.me)
 
