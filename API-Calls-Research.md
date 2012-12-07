@@ -52,19 +52,19 @@ JSON of just "[0]"
 
 ### Unsorted URLs
 
-https://www.google.com/voice/inbox/recent/starred/
-https://www.google.com/voice/inbox/recent/all/
-https://www.google.com/voice/inbox/recent/spam/
-https://www.google.com/voice/inbox/recent/spam/
-https://www.google.com/voice/inbox/recent/voicemail/
-https://www.google.com/voice/inbox/recent/sms/
-https://www.google.com/voice/inbox/recent/recorded/
-https://www.google.com/voice/inbox/recent/placed/
-https://www.google.com/voice/inbox/recent/received/
-https://www.google.com/voice/inbox/recent/missed/
-https://www.google.com/voice/settings/editDefaultForwarding/
-https://www.google.com/voice/settings/editGeneralSettings/
-https://www.google.com/voice/settings/tab/phones
-https://www.google.com/voice/settings/tab/groups
-https://www.google.com/voice/settings/tab/voicemailsettings
-https://www.google.com/voice/settings/editGroup/
+- https://www.google.com/voice/inbox/recent/starred/
+- https://www.google.com/voice/inbox/recent/all/
+- https://www.google.com/voice/inbox/recent/spam/
+- https://www.google.com/voice/inbox/recent/spam/
+- https://www.google.com/voice/inbox/recent/voicemail/
+- https://www.google.com/voice/inbox/recent/sms/
+- https://www.google.com/voice/inbox/recent/recorded/
+- https://www.google.com/voice/inbox/recent/placed/
+- https://www.google.com/voice/inbox/recent/received/
+- https://www.google.com/voice/inbox/recent/missed/
+- https://www.google.com/voice/settings/editDefaultForwarding/
+- https://www.google.com/voice/settings/editGeneralSettings/
+- https://www.google.com/voice/settings/tab/phones
+- https://www.google.com/voice/settings/tab/groups
+- https://www.google.com/voice/settings/tab/voicemailsettings
+- https://www.google.com/voice/settings/editGroup/
