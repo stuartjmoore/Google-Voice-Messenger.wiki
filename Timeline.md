@@ -1,0 +1,22 @@
+# Timeline of work to be done
+
+- UI design mock-ups
+- API research
+- Google Voice library
+-- Design
+-- Authentication
+-- Retrieve Inbox
+-- Send message
+-- Push notifications
+-- Retrieve all boxes
+-- Test
+- Database backend
+-- Design
+-- Build
+-- Link with library
+-- Test
+- UI frontend
+-- Build
+-- Link with database
+-- Link with library
+-- Test
