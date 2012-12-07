@@ -1,6 +1,6 @@
 # Design Ideas
 
-Mock-ups (or just text explanations) of what you wish to see from a Google Voice messenger client. Remember, we're only focusing on SMS for the first iteration.
+Post below your mock-ups (or just text explanations) of what you wish to see from a Google Voice messenger client. Remember, we're only focusing on SMS for the first iteration.
 
 [Android Design Guidelines](http://developer.android.com/design/index.html)
 
