@@ -29,7 +29,7 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 ## Screens
 
-Post ideas and PNGs here. Stock Messaging and Gmail are good templates to start from.
+Post ideas and images here. Stock Messaging and Gmail are good templates to start from.
 
 ### Stuart
 
@@ -37,6 +37,14 @@ To kick things off, I uploaded a [simple conversation screen](https://github.com
 
 ## Icon & Name
 
-Post ideas and PNGs here. 
+Post ideas and images here. 
 
 There's no reason to stick to Google Voice's branding. This app could be the user's one and only SMS app, why even mention Google Voice outside of the description? Their icon isn't great and even outside of Google's own newer branding. The "GV" prefix is overdone and distracting.
+
+Same goes for SMS. It's a technology standard and not an appropriate name.
+
+### Names
+
+- Messenger / Messaging / Messages
+- Convo / Conversations
+- Inbox
