@@ -1,17 +1,24 @@
 # Research
 
-## Get Inbox
+## Other Libraries
 
-The URL to retrieve a user's inbox.
+- [Google Voice Java](http://code.google.com/p/google-voice-java/)
+- [voice.js](https://github.com/amper5and/voice.js)
 
-## Push Notifications
+## URLs
+
+### Get Inbox
+
+To retrieve a user's inbox.
+
+### Push Notifications
 
 The URL (and headers) to enable push notifications.
 
-## Send Message
+### Send Message
 
-The URL to send a message.
+To send a message.
 
-## Login
+### Login
 
 The URL and returned tokens to log a user in.
