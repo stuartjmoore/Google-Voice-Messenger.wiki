@@ -12,3 +12,8 @@ Check-in! Let us know who Development,  are and how you can help.
 - Abilities: Web Development, Android Dev 
 - Devices: Galaxy Nexus, Xoom, Intercept 
 - Website: [tech.navarr.me](http://tech.navarr.me)
+
+**Teagan Glenn**
+- Abilities: Android Dev, Web Development
+- Devices: HTC DoubleShot, HTC G2 with access to Samsung Galaxy SIII
+- Website: [phurious.info] (http://phurious.info) (Currently down, setting up a new server)
