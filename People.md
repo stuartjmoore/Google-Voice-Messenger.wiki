@@ -22,3 +22,8 @@ Check-in! Let us know who Development,  are and how you can help.
 - Abilities: Graphic Design, Android Development, UX 
 - Devices: Galaxy Nexus
 - Website: [vincetran.me] (http://vincetran.me) [Twitter] (http://twitter.com/vincetran)
+
+**Bryon Keck**
+- Abilities: Web Development, Android Development
+- Devices: Nexus 4, Nexus S, Nexus, G1 (Galaxy Nexus Out of commission)
+- Website: [bryonkeck.com] (http://bryonkeck.com) [Twitter] (http://twitter.com/vertex)
