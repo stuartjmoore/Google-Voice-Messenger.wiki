@@ -31,9 +31,10 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 Post ideas and images here. Stock Messaging and Gmail are good templates to start from.
 
-### Stuart
+*Stuart*
 
-To kick things off, I uploaded a [simple conversation screen](https://github.com/stuartjmoore/Google-Voice-Messenger/tree/master/Mocks) (PNGs & PSD).
+![Inbox](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Inbox-Explaination.png)
+![Conversation](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Conversation-Explaination.png)
 
 ## Icon & Name
 
@@ -48,7 +49,4 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 - Messenger / Messaging / Messages
 - Convo / Conversations
 - Inbox
-
-### Navarr
-
-We could always go the ideology route and call it "Musketeer"  (One for all and all for one)
+- We could always go the ideology route and call it "Musketeer"  (One for all and all for one)
