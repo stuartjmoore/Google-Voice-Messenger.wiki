@@ -8,6 +8,11 @@
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
 - [Push Notifications](http://tokudu.com/2010/how-to-implement-push-notifications-for-android/)
 
+## Tokens
+
+- r = ?
+- _rnr_se = ?
+
 ## URLs
 
 ### Message Lists
