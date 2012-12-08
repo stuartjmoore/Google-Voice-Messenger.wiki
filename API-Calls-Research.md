@@ -10,8 +10,9 @@
 
 ## Tokens
 
-- r = ?
-- _rnr_se = ?
+- r=[?]
+- _rnr_se=[?]
+- page=p2 - Pagination
 
 ## URLs
 
@@ -67,7 +68,11 @@ POST /voice/inbox/mark/ messages=[message id]&read=1&_rnr_se=[pull from page]
 
 ### Login
 
-The URL and returned tokens to log a user in.
+The URL and returned tokens to log a user in. Old?
+
+*URL*
+
+POST /accounts/ClientLogin accountType=GOOGLE&Email=[google account]&Passwd=[google password]&service=grandcentral&source=[your app name]
 
 ***
 
