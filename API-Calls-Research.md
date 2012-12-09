@@ -12,7 +12,8 @@
 ## Tokens
 
 - r=[?]
-- _rnr_se=[?]
+- _rnr_se=[?] - Needs to be URL encoded
+- GALX=[?]
 - page=p2 - Pagination
 
 ## URLs
