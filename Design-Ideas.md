@@ -44,7 +44,7 @@ Post ideas and images here. Stock Messaging and Gmail are good templates to star
 
 Notifications are one of the biggest areas of failure for the stock Google Voice app. They don't take advantage of Jelly Bean's actions, they don't show the sender's photo, and they don't mark a message as read across devices.
 
-Here's a basic mock-up of what I'd like to see.
+Here's a basic mock-up of what I'd like to see. The "Mark as Read" button could be replaced by marking as read when a user swipes the notification away.
 
 ![Notifications](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Notification.png)
 
