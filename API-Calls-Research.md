@@ -3,6 +3,7 @@
 ## Other Libraries/Resources
 
 - [Google Voice Java](http://code.google.com/p/google-voice-java/)
+- [JSON Feeds](http://www.seankovacs.com/2010/01/im-in-love/)
 - [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing)
 - [Interfacing to Google Voice](http://www.j2i.net/blogengine/post/2009/08/01/Details-of-Interfacing-to-Google-Voice-Part-0-of-n.aspx)
 - [voice.js](https://github.com/amper5and/voice.js)
@@ -14,11 +15,23 @@
 - r=[?]
 - _rnr_se=[?] - Needs to be URL encoded
 - GALX=[?]
+- gvx=[?]
 - page=p2 - Pagination
 
 ## URLs
 
-### Message Lists
+### Message List
+
+*URL*
+
+- https://www.google.com/voice/m/x?m=list&l=inbox&o=0&lm=10
+- https://www.google.com/voice/m/x?m=list&l=sms&o=0&lm=10
+
+*Response*
+
+JSON
+
+### Message Lists (old?)
 
 To retrieve a user's messages.
 
