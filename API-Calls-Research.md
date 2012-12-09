@@ -4,6 +4,7 @@
 
 - [Google Voice Java](http://code.google.com/p/google-voice-java/)
 - [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing)
+- [Interfacing to Google Voice](http://www.j2i.net/blogengine/post/2009/08/01/Details-of-Interfacing-to-Google-Voice-Part-0-of-n.aspx)
 - [voice.js](https://github.com/amper5and/voice.js)
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
 - [Push Notifications](http://tokudu.com/2010/how-to-implement-push-notifications-for-android/)
