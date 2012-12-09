@@ -42,6 +42,7 @@ To retrieve a user's messages.
 - https://www.google.com/voice/inbox/recent/sms/
 - https://www.google.com/voice/inbox/recent/spam/
 - https://www.google.com/voice/inbox/recent/trash/
+- https://www.google.com/voice/b/0/inbox/search/?q=[query, name, phone number]&v=[unknown]
 
 *Response*
 
