@@ -35,3 +35,8 @@ Check-in! Let us know who Development,  are and how you can help.
 **Sean Tauber**
 - Abilities: Databases (MySQL, T-SQL, many SQLs), Java, PHP, Graphic Design, Bit o' Android
 - Devices: LG Optimus V (CM7.2), HP Touchpad (CM9)
+
+**Troy McCabe**
+- Abilities: Web Development (PHP, JS), Android Development
+- Devices: Motorola Droid, Motorola Droid4, Motorola Xoom, Asus TF101
+- Website [troymccabe.com] (http://troymccabe.com) [Twitter] (http://twitter.com/troymccabe)
