@@ -2,7 +2,7 @@
 
 Check-in! Let us know who Development,  are and how you can help.
 
-**Stuart**
+**Stuart Moore**
 - Roles: Project Lead, Designer
 - Secondary: Developer
 - Devices: Galaxy Nexus, Nexus S
