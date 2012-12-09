@@ -31,3 +31,7 @@ Check-in! Let us know who Development,  are and how you can help.
 **Keith Chester**
 - Abilities: Web Development, PHP, Python, Java, Javascript, Android, lots of IT backend experience
 - Devies: Samsung Galaxy S3, Nexus 7
+
+**Sean Tauber**
+- Abilities: Databases (MySQL, T-SQL, many SQLs), Java, PHP, Graphic Design, Bit o' Android
+- Devices: LG Optimus V (CM7.2), HP Touchpad (CM9)
