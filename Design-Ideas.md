@@ -13,6 +13,7 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 - Inbox/Starred/History/Trash/Spam
 - Conversation
+- Notifications
 
 ### Actions
 
@@ -38,6 +39,14 @@ Post ideas and images here. Stock Messaging and Gmail are good templates to star
 
 ![Inbox](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Inbox-Explaination.png)
 ![Conversation](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Conversation-Explaination.png)
+
+## Notifications
+
+Notifications are one of the biggest areas of failure for the stock Google Voice app. They don't take advantage of Jelly Bean's actions, they don't show the sender's photo, and they don't mark a message as read across devices.
+
+Here's a basic mock-up of what I'd like to see.
+
+![Notifications](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Notification.png)
 
 ## Icon & Name
 
