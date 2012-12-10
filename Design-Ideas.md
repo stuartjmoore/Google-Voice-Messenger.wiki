@@ -62,7 +62,7 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 - Messenger / Messaging / Messages
 - Inbox
 - Musketeer (One for all and all for one)
-- Connect
+- Connect, Hub
 
 ### Icon
 
