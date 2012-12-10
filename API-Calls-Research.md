@@ -22,6 +22,8 @@
 
 ### Message List
 
+To retrieve a user's messages. Looks to be harder to get (strange cookies), but provides a much better response. Simple JSON with all the needed data.
+
 *URL*
 
 - https://www.google.com/voice/m/x?m=list&l=inbox&o=0&lm=10
@@ -33,7 +35,7 @@ JSON
 
 ### Message Lists (old?)
 
-To retrieve a user's messages.
+To retrieve a user's messages. Easier to get, but more complex and larger data. Returns unneeded HTML and the JSON doesn't seem to have all the information.
 
 *URL*
 
@@ -46,7 +48,7 @@ To retrieve a user's messages.
 
 *Response*
 
-XML of JSON and HMTL
+XML of JSON & HMTL
 
 ***
 
