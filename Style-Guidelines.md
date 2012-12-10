@@ -16,7 +16,7 @@ public functionsAndClasses()
 ```java
 while() {
     // same line
-    // if, for, etc.
+    // if(), for(), etc.
 }
 ```
 
