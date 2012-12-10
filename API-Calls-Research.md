@@ -76,7 +76,7 @@ POST /voice/sms/send/ phoneNumber=[number to text]&text=[URL Encoded message]&_r
 
 ***
 
-### Mark Read
+### Mark Read, Starred, Archived, Deleted, Spam
 
 *URL*
 
