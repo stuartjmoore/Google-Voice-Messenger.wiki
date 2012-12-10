@@ -58,7 +58,20 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 
 ### Names
 
+- Convo / Conversation
 - Messenger / Messaging / Messages
-- Convo / Conversations
 - Inbox
-- We could always go the ideology route and call it "Musketeer"  (One for all and all for one)
+- Musketeer (One for all and all for one)
+- Connect
+
+### Icon
+
+We could use Google Voice's branding here and stick with the squared, blue speech bubble. The speech bubble is way overdone, but it's not confusing for users.
+
+The icon (and UI) need a single color.
+
+- Stock Google Voice uses blue
+- Stock Messaging uses green
+- Google+ Messenger uses red
+- Facebook Messenger uses blue
+- Google Talk uses blue
