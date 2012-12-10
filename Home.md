@@ -14,4 +14,6 @@ Post all wishes and mock-ups in [Design Ideas](https://github.com/stuartjmoore/G
 
 Before we get started, we need to figure out the API calls, so do some research and add it to [API Calls Research](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/API-Calls-Research).
 
+Take a look at the [style guidelines](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/Style-Guidelines) before you code anything.
+
 Once we're working, we need to be on the same page code wise, so read up on (and edit) [Code Object Modules](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/Code-Object-Modules).
