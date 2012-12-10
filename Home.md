@@ -4,7 +4,7 @@ Hello. All help is welcome, no matter what the level of expertise. If you want a
 
 Check-in by editing [People](https://github.com/stuartjmoore/Google-Voice-Messenger/wiki/People).
 
-Join the [Google+ Community](https://plus.google.com/u/0/communities/115529444883062327068) for non-definitive discussion.
+Join the [Google+ Community](https://plus.google.com/u/0/communities/115529444883062327068) for non-definitive discussion and a quicker back-and-forth messaging.
 
 ## Design
 
