@@ -1,27 +1,28 @@
 ## Indents
 
-```
+```java
       // 4 spaces
 ```
 
 ## Brackets
 
-```
-functions & classes
+```java
+public functionsAndClasses()
 {
     // next line
 }
 ```
 
-```
-while, for, if, etc {
+```java
+while() {
     // same line
+    // if, for, etc.
 }
 ```
 
 ## Variables
 
-```
+```java
 public Variable camelCase;
-private Variable _privateVariable;
+private Variable _underscorePrivateVariable;
 ```
