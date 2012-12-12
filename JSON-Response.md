@@ -1,37 +1,39 @@
+
 # **MESSAGE**
+***
 
-"197677b028a52c4831c6c9476aa56a72283f6d0a": {
+     "197677b028a52c4831c6c9476aa56a72283f6d0a": {
 
-     "id": "197677b028a52c4831c6c9476aa56a72283f6d0a",
+          "id": "197677b028a52c4831c6c9476aa56a72283f6d0a",
 
-     "phoneNumber": "+1##########",
+          "phoneNumber": "+1##########",
 
-     "displayNumber": "(###) ###-####",
+          "displayNumber": "(###) ###-####",
 
-     "startTime": "1355346189554",
+          "startTime": "1355346189554",
 
-     "displayStartDateTime": "12/12/12 2:03 PM",
+          "displayStartDateTime": "12/12/12 2:03 PM",
 
-     "displayStartTime": "2:03 PM",
+          "displayStartTime": "2:03 PM",
 
-     "relativeStartTime": "93 minutes ago",
+          "relativeStartTime": "93 minutes ago",
 
-     "note": "",
+          "note": "",
 
-     "isRead": true,
+          "isRead": true,
 
-     "isSpam": false,
+          "isSpam": false,
 
-     "isTrash": false,
+          "isTrash": false,
 
-     "star": false,
+          "star": false,
 
-     "messageText": "@@@@@@@@@@@@@@@@@",
+          "messageText": "@@@@@@@@@@@@@@@@@",
 
-     "labels": ["sms", "all"],
+          "labels": ["sms", "all"],
 
-     "type": 11,
+          "type": 11,
 
-     "children": ""
+          "children": ""
 
- }
+      }
