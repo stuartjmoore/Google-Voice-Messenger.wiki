@@ -40,3 +40,7 @@ Check-in! Let us know who Development,  are and how you can help.
 - Abilities: Web Development (PHP, JS), Android Development
 - Devices: Motorola Droid, Motorola Droid4, Motorola Xoom, Asus TF101
 - Website [troymccabe.com] (http://troymccabe.com) [Twitter] (http://twitter.com/troymccabe)
+
+**Michael Powell**
+- Abilities: Android Development, Some Webdev
+- Devices: HTC Evo Shift, Asus TF300
