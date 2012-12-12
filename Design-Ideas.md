@@ -23,7 +23,10 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 - Archive
 - Delete
 - Mark Spam
+- Block Caller
 - Add Contact
+- Add Note
+- Move to Inbox
 
 ## Device Requirements
 
