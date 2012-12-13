@@ -1,6 +1,6 @@
 # Design Ideas
 
-Post below your mock-ups in the [Google+ Community](https://plus.google.com/communities/115529444883062327068/stream/dbabc819-f1f8-4fd0-9eb0-26e78c9fad28).
+Post your mock-ups in the [Google+ Community](https://plus.google.com/communities/115529444883062327068/stream/dbabc819-f1f8-4fd0-9eb0-26e78c9fad28).
 
 - [Android Design Guidelines](http://developer.android.com/design/index.html)
 - [Holo Everywhere](http://www.holoeverywhere.com/)
