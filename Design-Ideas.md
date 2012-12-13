@@ -52,10 +52,12 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 
 - Friends (The screenshots can all be of characters from the TV show)
 - Purple (If we use that color. Sounds like People)
-- Convo / Conversation
-- Messenger / Messaging / Messages
-- Inbox, Connect, Hub
 - Musketeer (One for all and all for one)
+- Union (Text, voicemail, and phone in one app)
+- Inbox, Connect, Hub
+- Convo, Conversation
+- Messenger, Messaging, Messages
+- 
 
 ### Icon
 
