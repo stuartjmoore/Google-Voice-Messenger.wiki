@@ -96,9 +96,14 @@ POST /accounts/ClientLogin accountType=GOOGLE&Email=[google account]&Passwd=[goo
 *Also*
 
 - https://code.google.com/p/qgvdial/source/browse/experiments/01-login/mainwindow.cpp
-- https://accounts.google.com/ServiceLogin?nui=5&service=grandcentral&ltmpl=mobile&btmpl=mobile&passive=true&continue=https://www.google.com/voice/m
 - https://accounts.google.com/ServiceLogin
 - https://accounts.google.com/SmsAuth
+
+*Also also*
+
+- http://pastie.org/pastes/993425
+- https://www.google.com/accounts/ServiceLogin
+- https://www.google.com/accounts/ServiceLoginAuth
 
 ***
 
