@@ -93,6 +93,13 @@ The URL and returned tokens to log a user in. Old?
 
 POST /accounts/ClientLogin accountType=GOOGLE&Email=[google account]&Passwd=[google password]&service=grandcentral&source=[your app name]
 
+*Also*
+
+- https://code.google.com/p/qgvdial/source/browse/experiments/01-login/mainwindow.cpp
+- https://accounts.google.com/ServiceLogin?nui=5&service=grandcentral&ltmpl=mobile&btmpl=mobile&passive=true&continue=https://www.google.com/voice/m
+- https://accounts.google.com/ServiceLogin
+- https://accounts.google.com/SmsAuth
+
 ***
 
 ### Unknown
