@@ -2,7 +2,7 @@
 
 XML>JSON+HTML response. https://www.google.com/voice/inbox/recent/inbox/
 
-Using just the JSON is not suitable for us, we would have to regex through the HTML as well. Pure JSON is likely better.
+Using just the JSON is not suitable for us, we would have to regex through the HTML as well. Pure JSON is likely better (see below).
 
      "197677b028a52c4831c6c9476aa56a72283f6d0a": {
 
