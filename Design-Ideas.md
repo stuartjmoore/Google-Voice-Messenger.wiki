@@ -1,6 +1,6 @@
 # Design Ideas
 
-Post below your mock-ups (or just text explanations) of what you wish to see from a Google Voice messenger client. Remember, we're only focusing on SMS for the first iteration.
+Post below your mock-ups in the [Google+ Community](https://plus.google.com/communities/115529444883062327068/stream/dbabc819-f1f8-4fd0-9eb0-26e78c9fad28).
 
 - [Android Design Guidelines](http://developer.android.com/design/index.html)
 - [Holo Everywhere](http://www.holoeverywhere.com/)
@@ -11,7 +11,7 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 ### Screens
 
-- Inbox/Starred/History/Trash/Spam
+- Inbox/Starred/History/Calls/Trash/Spam
 - Conversation
 - Notifications
 
@@ -36,24 +36,13 @@ Post below your mock-ups (or just text explanations) of what you wish to see fro
 
 ## Screens
 
-Post ideas and images here. Stock Messaging and Gmail are good templates to start from.
-
-*Stuart*
-
-![Inbox](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Inbox-Explaination.png)
-![Conversation](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Stuart-Screen-Conversation-Explaination.png)
+Stock Messaging and Gmail are good templates to start from.
 
 ## Notifications
 
 Notifications are one of the biggest areas of failure for the stock Google Voice app. They don't take advantage of Jelly Bean's actions, they don't show the sender's photo, and they don't mark a message as read across devices.
 
-Here's a basic mock-up of what I'd like to see. The "Mark as Read" button could be replaced by marking as read when a user swipes the notification away.
-
-![Notifications](https://raw.github.com/stuartjmoore/Google-Voice-Messenger/master/Mocks/Notification.png)
-
 ## Icon & Name
-
-Post ideas and images here. 
 
 There's no reason to stick to Google Voice's branding. This app could be the user's one and only SMS app, why even mention Google Voice outside of the description? Their icon isn't great and even outside of Google's own newer branding. The "GV" prefix is overdone and distracting.
 
@@ -62,6 +51,7 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 ### Names
 
 - Friends (The screenshots can all be of characters from the TV show)
+- Purple (If we use that color. Sounds like People)
 - Convo / Conversation
 - Messenger / Messaging / Messages
 - Inbox, Connect, Hub
@@ -69,12 +59,12 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 
 ### Icon
 
-We could use Google Voice's branding here and stick with the squared, blue speech bubble. The speech bubble is way overdone, but it's not confusing for users.
+We could imply Google Voice's branding here and use with the squared speech bubble. The speech bubble is way overdone, but it's not confusing for users.
 
-The icon (and UI) need a single color.
+The icon (and UI) need a single color. I like purple.
 
-- Stock Google Voice uses blue
 - Stock Messaging uses green
-- Google+ Messenger uses red
+- Stock Google Voice uses blue
 - Facebook Messenger uses blue
 - Google Talk uses blue
+- Google+ Messenger uses red
