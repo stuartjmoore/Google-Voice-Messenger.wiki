@@ -48,7 +48,7 @@ A newer feed has been available since the HTML 5 mobile version was released. [h
 
 The only way I can find to test the feed is set my user-agent to iPod Touch and use the network inspector.
 
-It's not valid JSON, because the first line is ")]}',", but the rest is valid.
+It's not valid JSON, because the first line is **)]}',**, but the rest is valid.
 
 ```JSON
 {
