@@ -61,11 +61,11 @@ Same goes for SMS. It's a technology standard and not an appropriate name.
 
 ### Names
 
+- Friends (The screenshots can all be of characters from the TV show)
 - Convo / Conversation
 - Messenger / Messaging / Messages
-- Inbox
+- Inbox, Connect, Hub
 - Musketeer (One for all and all for one)
-- Connect, Hub
 
 ### Icon
 
