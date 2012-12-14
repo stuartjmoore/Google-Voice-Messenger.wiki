@@ -34,7 +34,7 @@ To retrieve a user's messages. Looks to be harder to get (strange cookies), but 
 
 JSON
 
-### Message Lists (old?)
+### Message Lists (old & crappy response)
 
 To retrieve a user's messages. Easier to get, but more complex and larger data. Returns unneeded HTML and the JSON doesn't seem to have all the information.
 
