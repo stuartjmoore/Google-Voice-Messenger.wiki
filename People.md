@@ -44,3 +44,7 @@ Check-in! Let us know who Development,  are and how you can help.
 **Michael Powell**
 - Abilities: Android Development, Some Webdev
 - Devices: HTC Evo Shift, Asus TF300
+
+**John Jacobs**
+- Abilities: Android, .NET, etc.
+- Devices: HTC G2 and a HTC Desire
