@@ -45,7 +45,7 @@ Check-in! Let us know who Development,  are and how you can help.
 - Abilities: Android Development, Some Webdev
 - Devices: HTC Evo Shift, Asus TF300
 
-**John Jacobs**
+**Kraft Gottes**
 - Abilities: Android, .NET, etc.
-- Devices: HTC G2 and a HTC Desire
-- Email Senator J at Gmail punto com.
+- Devices: HTC G2 and a HTC Desire 
+- Looking forward to coding! Kraft Gottes G mail.
