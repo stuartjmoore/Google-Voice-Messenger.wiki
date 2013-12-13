@@ -8,7 +8,6 @@
 - [Interfacing to Google Voice](http://www.j2i.net/blogengine/post/2009/08/01/Details-of-Interfacing-to-Google-Voice-Part-0-of-n.aspx)
 - [voice.js](https://github.com/amper5and/voice.js)
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
-- [Push Notifications](http://tokudu.com/2010/how-to-implement-push-notifications-for-android/)
 - [GVMax](https://www.gvmax.com/manual/)
 
 ## Tokens
@@ -20,6 +19,18 @@
 - page=p2 - Pagination
 
 ## URLs
+
+### Get Token
+
+*URL*
+
+/voice/xpc/?xpc=%7B%22cn%22%3A%22i70avDIMsA%22%2C%22tp%22%3Anull%2C%22pru%22%3A%22https%3A%2F%2Fwww.google.com%2Fvoice%2Fxpc%2Frelay%22%2C%22ppu%22%3A%22https%3A%2F%2Fwww.google.com%2Fvoice%2Fxpc%2Fblank%2F%22%2C%22lpu%22%3A%22https%3A%2F%2Fclients4.google.com%2Fvoice%2Fxpc%2Fblank%2F%22%7D
+
+*via*
+
+https://github.com/GRMrGecko/VoiceMac/blob/610dc8126f10b676fda4d573fb1983f9f17c248e/Classes/VoiceBase/MGMInstance.m
+
+***
 
 ### Message List
 
