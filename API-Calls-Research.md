@@ -2,13 +2,13 @@
 
 ## Other Libraries/Resources
 
-- [Google Voice Java](http://code.google.com/p/google-voice-java/)
+- [Google Voice Java](http://code.google.com/p/google-voice-java/) -- Useless now, Client Login deprecated. Need a new API that uses OAuth.
 - [JSON Feeds](http://www.seankovacs.com/2010/01/im-in-love/)
-- [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing)
+- [HTTP Requests](http://www.googlevoice.org/pages.php?title=sniffing) -- Dead link, the Wayback Machine can't find it, either.
 - [Interfacing to Google Voice](http://www.j2i.net/blogengine/post/2009/08/01/Details-of-Interfacing-to-Google-Voice-Part-0-of-n.aspx)
-- [voice.js](https://github.com/amper5and/voice.js)
+- [voice.js](https://github.com/amper5and/voice.js) -- Useless now, Client Login deprecated. Need a new API that uses OAuth.
 - [VoiceMac](https://github.com/GRMrGecko/VoiceMac)
-- [GVMax](https://www.gvmax.com/manual/)
+- GVMax -- Useless now, site shut down.
 
 ## Tokens
 
